@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
-import { Fredoka, Quicksand } from "next/font/google";
+import { Fredoka, Plus_Jakarta_Sans, Quicksand } from "next/font/google";
 import "./globals.css";
+
+const plusJakarta = Plus_Jakarta_Sans({
+  variable: "--font-jakarta",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+});
 
 const fredoka = Fredoka({
   variable: "--font-fredoka",
@@ -15,8 +21,9 @@ const quicksand = Quicksand({
 });
 
 export const metadata: Metadata = {
-  title: "Chibi Papercraft Japan | Low-Poly Asset Pack",
-  description: "Low-poly chibi cardboard & papercraft 3D assets for Unity. Fully optimized game-ready characters and environment building blocks.",
+  title: "Polyport | 3D Game Asset Studio & Portfolio",
+  description:
+    "Polyport crafts stylized low-poly 3D characters, modular environment kits, and Unity-ready asset packs for indie teams and game studios.",
 };
 
 export default function RootLayout({
@@ -27,7 +34,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${fredoka.variable} ${quicksand.variable} h-full antialiased`}
+      className={`${plusJakarta.variable} ${fredoka.variable} ${quicksand.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>

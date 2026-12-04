@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fdfaf2;
-  --foreground: #3a2e2b;
-  --font-sans: var(--font-quicksand);
-  --font-display: var(--font-fredoka);
+  --background: #faf7f2;
+  --foreground: #262220;
+  --font-sans: var(--font-jakarta);
+  --font-display: var(--font-jakarta);
 }
 
 @theme inline {
@@ -18,12 +18,35 @@ body {
   background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
-  /* Cardboard craft paper grain overlay using a clean CSS pattern */
-  background-image: 
+}
+
+/* Soft cozy studio elevation */
+.shadow-cozy-sm {
+  box-shadow: 0 2px 10px rgba(38, 34, 32, 0.05);
+}
+
+.shadow-cozy {
+  box-shadow: 0 10px 30px rgba(38, 34, 32, 0.07);
+}
+
+.shadow-cozy-lg {
+  box-shadow: 0 18px 45px rgba(38, 34, 32, 0.09);
+}
+
+/* Scoped Cardboard theme for Chibi Papercraft Japan */
+.theme-cardboard {
+  background-color: #fdfaf2;
+  color: #3a2e2b;
+  font-family: var(--font-quicksand);
+  background-image:
     radial-gradient(rgba(58, 46, 43, 0.04) 1px, transparent 0),
     radial-gradient(rgba(58, 46, 43, 0.04) 1px, transparent 0);
   background-size: 8px 8px;
   background-position: 0 0, 4px 4px;
+}
+
+.theme-cardboard .font-display {
+  font-family: var(--font-fredoka);
 }
 
 /* Cardboard style utilities */
