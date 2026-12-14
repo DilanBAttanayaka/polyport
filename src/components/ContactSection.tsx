@@ -2,13 +2,8 @@
 
 import React, { useState, useEffect } from "react";
 import Script from "next/script";
-import { Instagram, Youtube, Facebook } from "lucide-react";
-
-const PinterestIcon = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" {...props}>
-    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.08 3.16 9.42 7.63 11.16-.1-.94-.2-2.38.04-3.41.22-.93 1.4-5.95 1.4-5.95s-.36-.72-.36-1.78c0-1.66.96-2.9 2.18-2.9 1.03 0 1.53.77 1.53 1.69 0 1.03-.66 2.58-.99 4.01-.28 1.2.6 2.18 1.78 2.18 2.14 0 3.78-2.26 3.78-5.51 0-2.88-2.07-4.9-5.03-4.9-3.43 0-5.44 2.57-5.44 5.23 0 1.04.4 2.15.9 2.75.1.12.1.22.08.33-.1.38-.3 1.22-.34 1.39-.06.23-.18.28-.41.17-1.53-.71-2.48-2.94-2.48-4.73 0-3.85 2.8-7.39 8.07-7.39 4.24 0 7.53 3.02 7.53 7.05 0 4.21-2.65 7.6-6.34 7.6-1.24 0-2.4-.64-2.8-1.4 0 0-.61 2.33-.76 2.9-.27 1.05-1.02 2.37-1.52 3.17 1.12.35 2.32.54 3.56.54 6.63 0 12-5.37 12-12S18.63 0 12 0z" />
-  </svg>
-);
+import { SOCIAL_LINKS, STORE_LINKS } from "@/data/links";
+import { ExternalLinkIcon } from "@/components/ExternalLinkIcon";
 
 export default function ContactSection() {
   const [copied, setCopied] = useState(false);
@@ -119,42 +114,37 @@ export default function ContactSection() {
                 Follow Polyport
               </label>
               <div className="flex gap-2 flex-wrap">
-                <a
-                  href="https://www.instagram.com/polyport_studio/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-white hover:bg-[#faf7f2] border border-[#e6dfd5] text-[#262220] shadow-cozy-sm hover:-translate-y-0.5 transition-all flex items-center gap-1.5"
-                >
-                  <Instagram className="w-3.5 h-3.5 text-[#d96b52]" />
-                  Instagram
-                </a>
-                <a
-                  href="https://www.youtube.com/@PolyPort_studio"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-white hover:bg-[#faf7f2] border border-[#e6dfd5] text-[#262220] shadow-cozy-sm hover:-translate-y-0.5 transition-all flex items-center gap-1.5"
-                >
-                  <Youtube className="w-3.5 h-3.5 text-[#d96b52]" />
-                  YouTube
-                </a>
-                <a
-                  href="https://www.pinterest.com/polyport_studio/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-white hover:bg-[#faf7f2] border border-[#e6dfd5] text-[#262220] shadow-cozy-sm hover:-translate-y-0.5 transition-all flex items-center gap-1.5"
-                >
-                  <PinterestIcon className="w-3.5 h-3.5 text-[#d96b52]" />
-                  Pinterest
-                </a>
-                <a
-                  href="https://www.facebook.com/people/Polyport-Studio/61590437253713/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-white hover:bg-[#faf7f2] border border-[#e6dfd5] text-[#262220] shadow-cozy-sm hover:-translate-y-0.5 transition-all flex items-center gap-1.5"
-                >
-                  <Facebook className="w-3.5 h-3.5 text-[#d96b52]" />
-                  Facebook
-                </a>
+                {SOCIAL_LINKS.map((item) => (
+                  <a
+                    key={item.id}
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-white hover:bg-[#faf7f2] border border-[#e6dfd5] text-[#262220] shadow-cozy-sm hover:-translate-y-0.5 transition-all flex items-center gap-1.5"
+                  >
+                    <ExternalLinkIcon id={item.id} className="w-3.5 h-3.5 text-[#d96b52]" />
+                    {item.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div className="space-y-2">
+              <label className="text-[11px] font-bold uppercase tracking-wider text-[#7b716a] block">
+                Our Stores
+              </label>
+              <div className="flex gap-2 flex-wrap">
+                {STORE_LINKS.map((item) => (
+                  <a
+                    key={item.id}
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-white hover:bg-[#faf7f2] border border-[#e6dfd5] text-[#262220] shadow-cozy-sm hover:-translate-y-0.5 transition-all"
+                  >
+                    {item.label}
+                  </a>
+                ))}
               </div>
             </div>
           </div>

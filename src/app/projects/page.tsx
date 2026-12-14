@@ -13,7 +13,7 @@ export default function ProjectsPage() {
     buildings: ASSET_LIST.filter((a) => a.category === "buildings").length,
     blocks: ASSET_LIST.filter((a) => a.category === "blocks").length,
     propsAndTrees: ASSET_LIST.filter(
-      (a) => a.category === "props" || a.category === "trees"
+      (a) => a.category === "props" || a.category === "trees",
     ).length,
   };
 
@@ -33,9 +33,8 @@ export default function ProjectsPage() {
               Studio Projects &amp; 3D Packs
             </h1>
             <p className="text-sm sm:text-base text-[#6e655f] font-medium leading-relaxed">
-              Every Polyport package is sold as a complete, engine-ready pack
-              with clean topology, single-atlas UV layouts, and
-              production-tested rigs.
+              Every Polyport package ships as a complete, engine-ready pack with
+              clean topology, single-atlas UVs, and tested rigs.
             </p>
           </div>
         </section>
@@ -59,11 +58,11 @@ export default function ProjectsPage() {
               </h2>
 
               <p className="text-sm text-[#6e655f] font-medium leading-relaxed">
-                A stylized Feudal Japan low-poly 3D asset pack built with a
-                tactile cardboard &amp; papercraft aesthetic. Includes rigged
-                chibi characters with 11 animations, pre-built structures,
-                snapping modular walls/roofs, props, and stylized trees—all
-                sharing a single 2048×2048 texture atlas.
+                A stylized Feudal Japan low-poly 3D asset pack with a cardboard
+                &amp; papercraft look. Includes rigged chibi characters with 11
+                animations, pre-built buildings, snapping modular walls and
+                roofs, props, and trees sharing a single 2048×2048 texture
+                atlas.
               </p>
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
@@ -109,6 +108,14 @@ export default function ProjectsPage() {
                   Open Project
                   <ArrowRight className="w-4 h-4" />
                 </Link>
+                <a
+                  href="https://polyport-studio.itch.io/samurai-realm-vol-2-expanded-lightweight-edition"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-[#faf7f2] text-[#262220] text-xs font-bold border border-[#e6dfd5] shadow-cozy-sm hover:-translate-y-0.5 transition-all"
+                >
+                  Get on itch.io
+                </a>
                 <Link
                   href="/#contact"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#f3ede3] hover:bg-[#ebe2d5] text-[#262220] text-xs font-bold border border-[#e6dfd5] transition-all"
@@ -124,7 +131,7 @@ export default function ProjectsPage() {
                 <div className="relative rounded-xl overflow-hidden bg-black aspect-video">
                   <iframe
                     className="w-full h-full"
-                    src="https://www.youtube.com/embed/gxHB3Cu_0hQ"
+                    src="https://www.youtube.com/embed/Iw5KnAM5TEw"
                     title="Chibi Papercraft Japan — Demo Video"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerPolicy="strict-origin-when-cross-origin"
@@ -152,9 +159,9 @@ export default function ProjectsPage() {
               </h2>
 
               <p className="text-sm text-[#6e655f] font-medium leading-relaxed">
-                A complete modular character creation &amp; wardrobe pack for
-                Unity 6 URP. Includes Female and Male base rigs, 137 swappable
-                tops, bottoms, hairstyles, beards, shoes, and accessories—plus a
+                A modular character creation &amp; wardrobe pack for Unity 6
+                URP. Includes Female and Male base rigs, 137 swappable tops,
+                bottoms, hairstyles, beards, shoes, and accessories, plus a
                 no-code Character Builder, runtime{" "}
                 <code className="font-mono font-bold text-[#262220]">
                   CharacterWardrobe
@@ -173,9 +180,7 @@ export default function ProjectsPage() {
                   </div>
                 </div>
                 <div className="bg-[#faf7f2] border border-[#e6dfd5] rounded-2xl p-3 text-center">
-                  <div className="text-xl font-extrabold text-[#262220]">
-                    7
-                  </div>
+                  <div className="text-xl font-extrabold text-[#262220]">7</div>
                   <div className="text-[11px] font-semibold text-[#6e655f]">
                     Color Palettes
                   </div>
@@ -189,9 +194,7 @@ export default function ProjectsPage() {
                   </div>
                 </div>
                 <div className="bg-[#faf7f2] border border-[#e6dfd5] rounded-2xl p-3 text-center">
-                  <div className="text-xl font-extrabold text-[#262220]">
-                    6
-                  </div>
+                  <div className="text-xl font-extrabold text-[#262220]">6</div>
                   <div className="text-[11px] font-semibold text-[#6e655f]">
                     Lip-Sync Visemes
                   </div>
@@ -206,6 +209,14 @@ export default function ProjectsPage() {
                   Open Project
                   <ArrowRight className="w-4 h-4" />
                 </Link>
+                <a
+                  href="https://polyport-studio.itch.io/modular-character-pack-modern-life"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-[#faf7f2] text-[#262220] text-xs font-bold border border-[#e6dfd5] shadow-cozy-sm hover:-translate-y-0.5 transition-all"
+                >
+                  Get on itch.io
+                </a>
                 <Link
                   href="/#contact"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#f3ede3] hover:bg-[#ebe2d5] text-[#262220] text-xs font-bold border border-[#e6dfd5] transition-all"
@@ -221,7 +232,7 @@ export default function ProjectsPage() {
                 <div className="relative rounded-xl overflow-hidden bg-black aspect-video">
                   <iframe
                     className="w-full h-full"
-                    src="https://www.youtube.com/embed/pqE4GDWIfVQ"
+                    src="https://www.youtube.com/embed/A4zPlcUbG9k"
                     title="Modular Characters Pack — Demo Video"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerPolicy="strict-origin-when-cross-origin"

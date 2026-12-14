@@ -20,30 +20,30 @@ export default function PolyportHomePage() {
     {
       icon: Sparkles,
       accent: "bg-[#d96b52]/12 text-[#d96b52] border-[#d96b52]/25",
-      title: "Stylized Character Production",
+      title: "Optimized Low-Poly Meshes",
       description:
-        "Expressive chibi and low-poly characters with clean topology, humanoid/generic rigs, weapon sockets, and facial blendshapes.",
-    },
-    {
-      icon: Box,
-      accent: "bg-[#e3a83b]/15 text-[#b37b14] border-[#e3a83b]/30",
-      title: "Modular Environment Kits",
-      description:
-        "Grid-snapped architecture, props, and foliage engineered so level designers can assemble entire villages in minutes.",
+        "Clean topology with low triangle counts, zero N-gons, and consistent scale for smooth performance on mobile, PC, and VR.",
     },
     {
       icon: Layers,
       accent: "bg-[#5b8ec9]/15 text-[#4372aa] border-[#5b8ec9]/25",
-      title: "Single-Atlas Optimization",
+      title: "Low-Size Optimized Textures",
       description:
-        "Shared 2048×2048 texture atlases and disciplined triangle budgets built for smooth frame rates on mobile, PC, and VR.",
+        "Shared texture atlases and lightweight material setups that keep draw calls, VRAM usage, and download sizes small.",
+    },
+    {
+      icon: Box,
+      accent: "bg-[#e3a83b]/15 text-[#b37b14] border-[#e3a83b]/30",
+      title: "Modular & Rigged Assets",
+      description:
+        "Grid-snapped environment pieces, swappable character parts, and tested rigs ready to drop into Unity or Unreal.",
     },
     {
       icon: Wrench,
       accent: "bg-[#5f9670]/15 text-[#417350] border-[#5f9670]/25",
-      title: "Custom Studio Commissions",
+      title: "Ready-to-Use Asset Packs",
       description:
-        "Bespoke 3D asset packs, custom extensions to existing Polyport kits, and ready-to-drop Unity prefabs tailored to your game.",
+        "Every pack ships with organized prefabs, clean FBX exports, and straightforward documentation.",
     },
   ];
 
@@ -87,10 +87,8 @@ export default function PolyportHomePage() {
             </h1>
 
             <p className="text-base sm:text-lg text-[#6e655f] font-medium leading-relaxed max-w-xl">
-              Polyport is an independent 3D art studio crafting stylized
-              characters, modular environments, and performance-tuned Unity
-              asset packs—designed with handcrafted charm and production-grade
-              optimization.
+              Polyport is a 3D art studio making stylized characters, modular
+              environments, and optimized Unity asset packs.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -135,45 +133,65 @@ export default function PolyportHomePage() {
                 Built For &amp; Available On
               </span>
               <div className="flex flex-wrap items-center gap-2.5">
-                {/* Unity */}
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white border border-[#e6dfd5] shadow-cozy-sm text-xs font-bold text-[#262220]">
+                {/* Unity Asset Store */}
+                <a
+                  href="https://assetstore.unity.com/publishers/150926?preview=1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white hover:bg-[#faf7f2] border border-[#e6dfd5] shadow-cozy-sm hover:-translate-y-0.5 transition-all text-xs font-bold text-[#262220]"
+                >
                   <Image
                     src="/icons/unity.png"
-                    alt="Unity"
+                    alt="Unity Asset Store"
                     width={16}
                     height={16}
                     className="w-4 h-4 object-contain"
                   />
                   <span>Unity</span>
-                </div>
+                </a>
 
-                {/* Unreal Engine */}
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white border border-[#e6dfd5] shadow-cozy-sm text-xs font-bold text-[#262220]">
+                {/* Unreal Fab */}
+                <a
+                  href="https://www.fab.com/sellers/Studio%20Polyport"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white hover:bg-[#faf7f2] border border-[#e6dfd5] shadow-cozy-sm hover:-translate-y-0.5 transition-all text-xs font-bold text-[#262220]"
+                >
                   <Image
                     src="/icons/unreal.png"
-                    alt="Unreal Engine"
+                    alt="Unreal Fab"
                     width={16}
                     height={16}
                     className="w-4 h-4 object-contain"
                   />
-                  <span>Unreal</span>
-                </div>
+                  <span>Unreal Fab</span>
+                </a>
 
                 {/* itch.io */}
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white border border-[#e6dfd5] shadow-cozy-sm text-xs font-bold text-[#262220]">
+                <a
+                  href="https://polyport-studio.itch.io/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white hover:bg-[#faf7f2] border border-[#e6dfd5] shadow-cozy-sm hover:-translate-y-0.5 transition-all text-xs font-bold text-[#262220]"
+                >
                   <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#fa5c5c]" aria-hidden="true">
                     <path d="M3.13 2.5C2.06 3.13 1 5.15 1 6.23v1.1c0 1.38 1.29 2.61 2.44 2.61 1.4 0 2.56-1.16 2.56-2.54 0 1.38 1.12 2.54 2.52 2.54s2.48-1.16 2.48-2.54c0 1.38 1.18 2.54 2.58 2.54h.84c1.4 0 2.58-1.16 2.58-2.54 0 1.38 1.08 2.54 2.48 2.54s2.52-1.16 2.52-2.54c0 1.38 1.16 2.54 2.56 2.54C21.71 9.94 23 8.71 23 7.33v-1.1c0-1.08-1.06-3.1-2.13-3.73-3.21-.13-6.11-.17-8.87-.17s-5.66.04-8.87.17ZM9.5 11.45c-.79 0-1.48.43-1.85 1.08-.37-.65-1.06-1.08-1.85-1.08-.65 0-1.23.29-1.63.74L3 19.6c0 1.05.9 1.9 2 1.9h14c1.1 0 2-.85 2-1.9l-1.17-7.41a2.14 2.14 0 0 0-1.63-.74c-.79 0-1.48.43-1.85 1.08a2.14 2.14 0 0 0-1.85-1.08h-5Zm2.5 2.05 2.6 2.5h-1.6v2.7h-2V16H9.4l2.6-2.5Z" />
                   </svg>
                   <span>itch.io</span>
-                </div>
+                </a>
 
                 {/* CGTrader */}
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white border border-[#e6dfd5] shadow-cozy-sm text-xs font-bold text-[#262220]">
+                <a
+                  href="https://www.cgtrader.com/designers/polyport-studio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white hover:bg-[#faf7f2] border border-[#e6dfd5] shadow-cozy-sm hover:-translate-y-0.5 transition-all text-xs font-bold text-[#262220]"
+                >
                   <svg viewBox="0 0 24 24" className="w-4 h-4 fill-[#22a6f2]" aria-hidden="true">
                     <path d="M12 1.5 2.8 6.8v10.4L12 22.5l9.2-5.3V6.8L12 1.5Zm0 2.4 6.9 4-6.9 4-6.9-4 6.9-4Zm-7.1 5.9 6.1 3.5v6.8l-6.1-3.5V9.8Zm14.2 0v6.8l-6.1 3.5v-6.8l6.1-3.5Z" />
                   </svg>
                   <span>CGTrader</span>
-                </div>
+                </a>
               </div>
             </div>
           </div>
@@ -348,8 +366,8 @@ export default function PolyportHomePage() {
                   </h3>
                   <p className="text-sm text-[#6e655f] font-medium leading-relaxed">
                     12 rigged chibi characters with 11 animations, 5 pre-built
-                    buildings, modular snapping blocks, and stylized props &amp;
-                    trees—ready for Unity 2022.3+.
+                    buildings, modular snapping blocks, props, and stylized
+                    trees for Unity 2022.3+.
                   </p>
                 </div>
               </div>
@@ -362,6 +380,14 @@ export default function PolyportHomePage() {
                   Open Project Page
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
+                <a
+                  href="https://polyport-studio.itch.io/samurai-realm-vol-2-expanded-lightweight-edition"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#faf7f2] hover:bg-[#f3ede3] text-[#262220] text-xs font-bold border border-[#e6dfd5] shadow-cozy-sm hover:-translate-y-0.5 transition-all"
+                >
+                  Get on itch.io
+                </a>
               </div>
             </div>
 
@@ -394,7 +420,7 @@ export default function PolyportHomePage() {
                   </h3>
                   <p className="text-sm text-[#6e655f] font-medium leading-relaxed">
                     137 modular tops, bottoms, hairstyles, beards, shoes &amp;
-                    accessories across Male and Female bases—with Character
+                    accessories across Male and Female bases, with Character
                     Builder, runtime C# API, hair spring physics &amp; 17+
                     blendshapes.
                   </p>
@@ -409,6 +435,14 @@ export default function PolyportHomePage() {
                   Open Project Page
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
+                <a
+                  href="https://polyport-studio.itch.io/modular-character-pack-modern-life"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#faf7f2] hover:bg-[#f3ede3] text-[#262220] text-xs font-bold border border-[#e6dfd5] shadow-cozy-sm hover:-translate-y-0.5 transition-all"
+                >
+                  Get on itch.io
+                </a>
               </div>
             </div>
           </div>
@@ -424,11 +458,12 @@ export default function PolyportHomePage() {
               What Polyport Does
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#262220]">
-              Built for Indie Teams &amp; Game Studios
+              Optimized Low-Poly Asset Packs
             </h2>
             <p className="text-sm text-[#6e655f] font-medium">
-              From off-the-shelf asset packs to bespoke commissions, every asset
-              is delivered clean, documented, and engine-ready.
+              We create game-ready 3D asset packs with clean low-poly meshes and
+              lightweight, optimized textures to keep your project fast and
+              small.
             </p>
           </div>
 
@@ -469,7 +504,7 @@ export default function PolyportHomePage() {
                 Production Standards
               </span>
               <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#262220]">
-                How Every Asset Pack Is Engineered
+                How We Build Every Asset Pack
               </h2>
             </div>
             <div className="flex items-center gap-2 text-xs font-bold text-[#417350] bg-[#5f9670]/12 px-3.5 py-2 rounded-xl border border-[#5f9670]/25">

@@ -45,7 +45,7 @@ const SHOWCASE_TABS: ShowcaseTab[] = [
     count: "19 Tops",
     image: "/modular-pack/2.png",
     description:
-      "19 stylized tops including hoodies, blazers, collared shirts, sweaters, crop tops, and striped tees—all compatible with the 7 color palettes.",
+      "19 stylized tops including hoodies, blazers, collared shirts, sweaters, crop tops, and striped tees. Works with all 7 color palettes.",
   },
   {
     id: "female-bottom",
@@ -54,7 +54,7 @@ const SHOWCASE_TABS: ShowcaseTab[] = [
     count: "16 Bottoms",
     image: "/modular-pack/1.png",
     description:
-      "16 trousers, cargo joggers, skirts, and shorts—including _BT variants engineered to tuck cleanly into _BT boots.",
+      "16 trousers, cargo joggers, skirts, and shorts, including _BT variants made to tuck cleanly into _BT boots.",
   },
   {
     id: "male-top",
@@ -63,7 +63,7 @@ const SHOWCASE_TABS: ShowcaseTab[] = [
     count: "15 Tops",
     image: "/modular-pack/5.png",
     description:
-      "15 male tops spanning striped sweaters, dress shirts with ties, blazers, jackets, and casual tees.",
+      "15 male tops including striped sweaters, dress shirts with ties, blazers, jackets, and casual tees.",
   },
   {
     id: "male-top-textured",
@@ -90,7 +90,7 @@ const SHOWCASE_TABS: ShowcaseTab[] = [
     count: "16 Hairstyles",
     image: "/modular-pack/10.png",
     description:
-      "16 male hairstyles including short crops, long tied hair, beanies, and caps—paired with 5 hair color materials and 7 hat palettes.",
+      "16 male hairstyles including short crops, long tied hair, beanies, and caps, paired with 5 hair color materials and 7 hat palettes.",
   },
   {
     id: "male-beard",
@@ -184,11 +184,11 @@ export default function ModularCharactersPackPage() {
             </h1>
 
             <p className="text-sm sm:text-base text-[#6e655f] font-medium leading-relaxed">
-              A complete stylized character creation &amp; wardrobe system for
-              Unity 6 URP. Mix and match 137 modular clothing, hair, beard,
-              footwear, and accessory pieces across Male and Female bases—with a
-              no-code Character Builder, runtime C# wardrobe API, hair spring
-              physics, and full facial blendshapes.
+              A stylized character creation &amp; wardrobe system for Unity 6
+              URP. Mix and match 137 modular clothing, hair, beard, footwear,
+              and accessory pieces across Male and Female bases, with a no-code
+              Character Builder, runtime C# wardrobe API, hair spring physics,
+              and facial blendshapes.
             </p>
 
             <div className="grid grid-cols-3 gap-3">
@@ -224,6 +224,14 @@ export default function ModularCharactersPackPage() {
                 Explore Wardrobe Categories
               </a>
               <a
+                href="https://polyport-studio.itch.io/modular-character-pack-modern-life"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-5 py-2.5 rounded-xl bg-[#fa5c5c] hover:bg-[#e54d4d] text-white text-xs font-bold shadow-cozy-sm hover:-translate-y-0.5 transition-all"
+              >
+                Get on itch.io
+              </a>
+              <a
                 href="#contact"
                 className="px-5 py-2.5 rounded-xl bg-white hover:bg-[#f3ede3] text-[#262220] text-xs font-bold border border-[#e6dfd5] shadow-cozy-sm hover:-translate-y-0.5 transition-all"
               >
@@ -238,7 +246,7 @@ export default function ModularCharactersPackPage() {
               <div className="relative rounded-2xl overflow-hidden bg-black aspect-video">
                 <iframe
                   className="w-full h-full"
-                  src="https://www.youtube.com/embed/pqE4GDWIfVQ"
+                  src="https://www.youtube.com/embed/A4zPlcUbG9k"
                   title="Modular Characters Pack — Demo Video"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   referrerPolicy="strict-origin-when-cross-origin"
@@ -359,7 +367,7 @@ export default function ModularCharactersPackPage() {
             </h2>
             <p className="text-sm text-[#6e655f] font-medium leading-relaxed">
               Every character prefab supports real-time secondary motion out of
-              the box—keeping hairstyles, ponytails, and body motion responsive
+              the box, keeping hairstyles, ponytails, and body motion responsive
               during movement and idle animations without third-party plugins.
             </p>
 
