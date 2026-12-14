@@ -3,6 +3,9 @@
 :root {
   --background: #faf7f2;
   --foreground: #262220;
+  --font-jakarta: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-fredoka: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+  --font-quicksand: "Quicksand", ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-jakarta);
   --font-display: var(--font-jakarta);
 }
